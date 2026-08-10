@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # hey, i'm alana 👋
 
 ### 3rd year B.E. CSE (IoT) student · AI/ML · software · IoT · cybersecurity
